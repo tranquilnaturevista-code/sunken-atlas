@@ -1,0 +1,18 @@
+[
+  {
+    "name": "1-cover-atlas-half-inked.jpg",
+    "query": "?shot=cover&seed=atlas"
+  },
+  {
+    "name": "2-title-atlas.jpg",
+    "query": "?shot=title&seed=atlas"
+  },
+  {
+    "name": "3-wardens-chase.jpg",
+    "query": "?shot=wardens&seed=warden3"
+  },
+  {
+    "name": "4-page-complete.jpg",
+    "query": "?shot=complete&seed=atlas"
+  }
+]
